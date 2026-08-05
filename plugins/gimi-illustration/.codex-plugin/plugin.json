@@ -1,0 +1,38 @@
+{
+  "name": "gimi-illustration",
+  "version": "2.0.0",
+  "description": "A reusable hand-drawn illustration skill for turning Chinese article text into coherent image prompts, with optional custom IP enrollment and reference-guided workflows.",
+  "author": {
+    "name": "GiMi-Xiaomi",
+    "url": "https://github.com/GiMi-Xiaomi"
+  },
+  "homepage": "https://github.com/GiMi-Xiaomi/gimi-illustration-skill",
+  "repository": "https://github.com/GiMi-Xiaomi/gimi-illustration-skill",
+  "license": "MIT",
+  "keywords": [
+    "illustration",
+    "hand-drawn",
+    "image-prompts",
+    "custom-ip",
+    "gimi"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Gimi Illustration",
+    "shortDescription": "Create coherent hand-drawn illustration prompts.",
+    "longDescription": "Gimi Illustration routes Chinese article illustration requests and custom IP enrollment through a structured workflow. It includes style, composition, prompt, QA, IP reference, and example assets while preserving the original skill's relative resource paths.",
+    "developerName": "GiMi-Xiaomi",
+    "category": "Creative",
+    "capabilities": [
+      "Prompt generation",
+      "Reference-guided illustration",
+      "Custom IP workflows"
+    ],
+    "websiteURL": "https://github.com/GiMi-Xiaomi/gimi-illustration-skill",
+    "defaultPrompt": [
+      "Create a hand-drawn illustration prompt from this Chinese article.",
+      "Plan a coherent series of illustration prompts in quirky-sketch style.",
+      "Enroll this original character as a custom IP using Step 0."
+    ]
+  }
+}
